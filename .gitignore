@@ -1,0 +1,13 @@
+# 版权敏感：蒋晖原始素材的文本提取，不可分发
+references/sources/
+
+# 临时文件
+*_temp_*
+temp_*
+~$*
+*.baiduyun*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
